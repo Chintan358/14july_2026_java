@@ -26,11 +26,13 @@
 	
 						<span class="text-success">${success}</span>
                         <form action="reg" method="post">
+                        
+                        	<input type="hidden" name="id" value="${student.getId()}">
                             <!-- Name -->
                             <div class="mb-3">
                                 <label class="form-label">Name</label>
                                 <input type="text" class="form-control"
-                                    placeholder="Enter your name" name="name" required>
+                                    placeholder="Enter your name" name="name" value="${student.getName()}" required>
                                     
                                     
                             </div>
@@ -39,14 +41,14 @@
                             <div class="mb-3">
                                 <label class="form-label">Email</label>
                                 <input type="email" class="form-control"
-                                    placeholder="Enter your email" name="email" required>
+                                    placeholder="Enter your email" name="email" value="${student.getEmail()}" required>
                             </div>
 
                             <!-- Age -->
                             <div class="mb-3">
                                 <label class="form-label">Age</label>
                                 <input type="number" class="form-control"
-                                    placeholder="Enter your age" min="1" name="age" required>
+                                    placeholder="Enter your age" min="1" name="age" value="${student.getAge()}" required>
                             </div>
 
                             <!-- Submit Button -->
@@ -58,7 +60,7 @@
 
                         </form>
                         <br>
-                        <a href="display.jsp" class="btn btn-success">View all Students</a>
+                        <a href="display" class="btn btn-success">View all Students</a>
 
                     </div>
                 </div>

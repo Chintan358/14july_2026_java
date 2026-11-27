@@ -16,9 +16,12 @@ public class RegController extends HttpServlet {
 	@Override
 	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		
+		String id = req.getParameter("id");
 		String name = req.getParameter("name");
 		String email= req.getParameter("email");
 		int age = Integer.parseInt(req.getParameter("age"));
+		
+		
 		
 		Student st = new Student();
 		st.setName(name);
@@ -26,13 +29,27 @@ public class RegController extends HttpServlet {
 		st.setAge(age);
 		
 		StudentDao dao = new StudentDao();
-		int i = dao.createStudent(st);
 		
-		if(i>0)
+		if(id.equals(""))
 		{
-			req.setAttribute("success", "Registration successfully !!!");
-			req.getRequestDispatcher("index.jsp").forward(req, resp);
+			int i = dao.createStudent(st);
+			if(i>0)
+			{
+				req.setAttribute("success", "Registration successfully !!!");
+				req.getRequestDispatcher("index.jsp").forward(req, resp);
+			}
 		}
+		else
+		{
+			st.setId(Integer.parseInt(id));
+			int i = dao.updateStudent(st);
+			if(i>0)
+			{
+				req.setAttribute("success", "Update successfully !!!");
+				req.getRequestDispatcher("index.jsp").forward(req, resp);
+			}
+		}
+		
 		
 	}
 }
