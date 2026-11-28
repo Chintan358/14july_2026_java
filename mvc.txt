@@ -1,0 +1,14 @@
+Product - crud operation [id, name, price, qty]
+- create table in database
+- create project setup
+
+- create model - same as table
+- create view
+
+- Create controller
+- get all data in controller
+- set all data in model
+- create Dao
+- call dao function and pass model object as argument
+- validation return value
+- send request to appropriate servelt or jsp
