@@ -56,6 +56,8 @@
                                 <button type="reset" class="btn btn-secondary">
                                     Reset
                                 </button>
+                                
+                                <a href="display" class="btn btn-success">Display</a>
                             </div>
 
                         </form>
