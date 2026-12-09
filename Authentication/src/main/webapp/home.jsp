@@ -9,7 +9,7 @@
 <body>
 	
 	<%
-	   String uname = (String)session.getAttribute("uname");
+	String uname = (String)session.getAttribute("uname");
 	if(uname==null)
 	{
 		request.setAttribute("err", "Please login first");
