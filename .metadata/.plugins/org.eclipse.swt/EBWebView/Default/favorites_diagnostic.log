@@ -1666,3 +1666,52 @@
 2026-12-09 04:48:15.925: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-09 04:48:15.925: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-09 05:21:11.375: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 04:27:36.100: [INFO] CurrentProfilePath: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:27:36.100: [INFO] Profiles total count: 1
+2026-12-10 04:27:36.100: [INFO] Profile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:27:36.100: [INFO] LastUsedProfileDir: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:27:36.100: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:27:36.100: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 04:27:36.100: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 04:27:36.100: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 04:27:36.100: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 04:28:20.549: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 04:32:03.026: [INFO] CurrentProfilePath: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:32:03.026: [INFO] Profiles total count: 1
+2026-12-10 04:32:03.026: [INFO] Profile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:32:03.026: [INFO] LastUsedProfileDir: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:32:03.026: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:32:03.026: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 04:32:03.026: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 04:32:03.026: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 04:32:03.026: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 04:32:03.303: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 04:32:30.154: [INFO] CurrentProfilePath: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:32:30.154: [INFO] Profiles total count: 1
+2026-12-10 04:32:30.154: [INFO] Profile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:32:30.154: [INFO] LastUsedProfileDir: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 04:32:30.154: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-10 04:32:30.154: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 04:32:30.154: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 04:32:30.154: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 04:32:30.154: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 05:08:17.915: [INFO] CurrentProfilePath: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 05:08:17.915: [INFO] Profiles total count: 1
+2026-12-11 05:08:17.915: [INFO] Profile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-11 05:08:17.915: [INFO] LastUsedProfileDir: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 05:08:17.915: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-11 05:08:17.915: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 05:08:17.915: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 05:08:17.915: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 05:08:17.915: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 05:10:02.032: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 05:18:23.025: [INFO] CurrentProfilePath: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 05:18:23.025: [INFO] Profiles total count: 1
+2026-12-11 05:18:23.025: [INFO] Profile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-11 05:18:23.025: [INFO] LastUsedProfileDir: D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 05:18:23.025: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-09-26T04:55:47.041Z
+2026-12-11 05:18:23.025: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 05:18:23.025: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 05:18:23.025: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 05:18:23.025: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 05:35:07.024: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

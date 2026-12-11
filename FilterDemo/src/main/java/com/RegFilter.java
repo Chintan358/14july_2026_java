@@ -37,6 +37,11 @@ public class RegFilter extends HttpFilter {
 			req.setAttribute("emailErr", "Email is required !!!");
 			rd.forward(req, resp);
 		}
+		else if(!Validator.emailValidator(email))
+		{
+			req.setAttribute("emailErr", "Invalid email !!!");
+			rd.forward(req, resp);
+		}
 		
 		if(phone.equals("") || phone.equals(null))
 		{
