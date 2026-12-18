@@ -2,7 +2,7 @@
 <%@page import="java.util.ArrayList"%>
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
-
+<%@taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -42,7 +42,7 @@
 
                     <tbody>
                        
-                       <%
+                      <%--  <%
                        ArrayList<Product> products = (ArrayList)request.getAttribute("products");
                        for(Product p : products)
                        { %>
@@ -53,8 +53,16 @@
                            <td><%=p.getQty() %></td>
                            </tr>
                        <%}
-                       %>
+                       %> --%>
                        
+                       <c:forEach var="dt" items="${products}">
+                       <tr>
+                           <td>${dt.getId()}</td>
+                           <td>${dt.getName()}</td>
+                           <td>${dt.getPrice()}</td>
+                           <td>${dt.getQty()}</td>
+                           </tr>
+                       </c:forEach>
                         
 
                        
@@ -68,7 +76,7 @@
                 <a href="index.jsp" class="btn btn-danger">Add Product</a>
             </div>
             <div class="card-footer text-muted text-end">
-                Total Products: <%=products.size() %>
+               <%--  Total Products: <%=products.size() %> --%>
             </div>
 
         </div>
