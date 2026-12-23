@@ -1,3 +1,5 @@
-2026/12/15-10:27:13.060 d14 Reusing MANIFEST D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/15-10:27:13.061 d14 Recovering log #3
-2026/12/15-10:27:13.062 d14 Reusing old log D:\Chintan_wok\14july_2026_java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/23-10:51:22.202 36ac Recovering log #14
+2026/12/23-10:51:22.202 36ac Level-0 table #16: started
+2026/12/23-10:51:22.202 36ac Level-0 table #16: 0 bytes OK
+2026/12/23-10:51:22.207 36ac Delete type=0 #14
+2026/12/23-10:51:22.207 36ac Delete type=3 #13
