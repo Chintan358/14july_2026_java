@@ -64,6 +64,10 @@
                                     class="btn btn-success">
                                 Register
                             </button>
+                            
+                            <br>
+                            
+                            <a href="display" class="btn btn-primary">Display</a>
                         </div>
 
                     </form>

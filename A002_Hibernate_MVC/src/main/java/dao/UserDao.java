@@ -1,5 +1,7 @@
 package dao;
 
+import java.util.List;
+
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
@@ -40,6 +42,14 @@ public class UserDao {
 		
 		return i;
 		
+	}
+
+
+	public List<User> listUser() {
+		
+		Session s = sf.openSession();
+		Transaction tx = s.beginTransaction();
+		return s.createQuery("from User").list();
 	}
 	
 }
