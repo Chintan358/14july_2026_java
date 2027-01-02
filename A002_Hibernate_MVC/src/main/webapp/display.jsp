@@ -35,8 +35,8 @@
                     <td>${dt.getId()}</td>
                     <td>${dt.getName() }</td>
                     <td>${dt.getEmail() }</td>
-                    <td><a href="" class="btn btn-secondary">Update</a></td>
-                     <td><a href="" class="btn btn-danger">Delete</a></td>
+                    <td><a href="update?action=update&id=${dt.getId()}" class="btn btn-secondary">Update</a></td>
+                     <td><a href="update?action=delete&id=${dt.getId()}" class="btn btn-danger">Delete</a></td>
                 </tr>
 		</c:forEach>
                

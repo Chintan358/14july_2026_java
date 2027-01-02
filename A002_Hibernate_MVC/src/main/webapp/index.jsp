@@ -28,6 +28,7 @@
 					<span class="text-success">${success }</span>
                     <form action="reg" method="POST">
 
+				<input type="hidden" name="id" value="${user.getId()}">
                         <!-- Name -->
                         <div class="mb-3">
                             <label class="form-label">Name</label>
@@ -35,6 +36,7 @@
                                    name="name"
                                    class="form-control"
                                    placeholder="Enter your name"
+                                   value="${user.getName()}"
                                    required>
                         </div>
 
@@ -45,6 +47,7 @@
                                    name="email"
                                    class="form-control"
                                    placeholder="Enter your email"
+                                   value="${user.getEmail() }"
                                    required>
                         </div>
 
@@ -55,6 +58,7 @@
                                    name="password"
                                    class="form-control"
                                    placeholder="Enter your password"
+                                   value="${user.getPassword() }"
                                    required>
                         </div>
 

@@ -19,12 +19,17 @@ public class RegController extends HttpServlet {
 		String name = req.getParameter("name");
 		String email = req.getParameter("email");
 		String pass = req.getParameter("password");
-		
-		
+		String id = req.getParameter("id");
+		System.out.println(id);
 		User u = new User();
 		u.setName(name);
 		u.setEmail(email);
 		u.setPassword(pass);
+		
+		if(!id.equals("") )
+		{
+			u.setId(Integer.parseInt(id));
+		}
 		
 		UserDao dao = new UserDao();
 		int i = dao.createUser(u);
